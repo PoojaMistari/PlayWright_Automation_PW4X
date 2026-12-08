@@ -8,4 +8,5 @@ test('test', async ({ page }) => {
   await page.locator('[data-test="password"]').fill('tta_secret');
   await page.locator('[data-test="login-button"]').click();
   await page.locator('[data-test="primary-header"]').getByText('TTACart').click();
+  await expect(page.locator('[data-test="primary-header"]').getByText('TTACart')).toBeVisible();
 });
