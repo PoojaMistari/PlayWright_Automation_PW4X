@@ -8,10 +8,11 @@
   "type": "commonjs",
   "devDependencies": {
     "@playwright/test": "^1.65.2",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "allure-playwright": "^3.16.0"
   },
   "dependencies": {
-    "allure-commandline": "^2.46.2"
+    "allure-commandline": "^2.46.2",
+    "dotenv": "^18.0.10"
   }
 }
